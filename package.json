@@ -11,14 +11,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bidding/mkslge.github.io.git"
+    "url": "git+https://github.com/profess/mkslge.github.io.git"
   },
   "author": "Mark Seeliger",
   "license": "GPL-3.0",
   "bugs": {
-    "url": "https://github.com/bidding/mkslge.github.io/issues"
+    "url": "https://github.com/profess/mkslge.github.io/issues"
   },
-  "homepage": "https://github.com/bidding/mkslge.github.io#readme",
+  "homepage": "https://github.com/profess/mkslge.github.io#readme",
   "dependencies": {
     "cpy": "^11.0.1",
     "handlebars": "^4.7.7"

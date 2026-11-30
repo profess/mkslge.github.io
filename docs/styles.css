@@ -5,16 +5,27 @@
 
 :root {
   --site-fg: black;
-  --site-accent: hsl(0, 72%, 42%);
+  --site-accent: #111111;
   --site-inverse: white;
   --site-inverse-muted: lightgray;
 }
 
 /* ---------- Base ---------- */
 
+/* "Minecraft" by Craftron Gaming, from https://www.dafont.com/minecraft.font (listed as 100% Free). */
+@font-face {
+  font-family: "Minecraft";
+  src: url("/static/fonts/Minecraft.ttf") format("truetype");
+  font-display: swap;
+}
+
+/* "html body" outranks Tailwind's preflight, which loads later and resets body's font. */
+html body {
+  font-family: "Minecraft", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
 body {
   position: absolute;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   display: flex;
   flex-direction: column;
   min-height: 100%;
@@ -98,6 +109,19 @@ a {
 
 .menu .active {
   font-weight: 500;
+}
+
+/* The pixel font is wide; keep the three nav links on one line on phones. */
+@media (max-width: 600px) {
+  .menu a {
+    font-size: 15pt;
+  }
+}
+
+@media (max-width: 360px) {
+  .menu a {
+    font-size: 12pt;
+  }
 }
 
 /* ---------- Main content ---------- */

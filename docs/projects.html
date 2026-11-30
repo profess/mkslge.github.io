@@ -107,7 +107,6 @@ a {
 .content {
   font-weight: 300;
   font-size: 18pt;
-  padding: 30px;
   padding: 0 10%;
   flex-grow: 1;
 }
@@ -303,15 +302,15 @@ a {
 
 }
 </style>
-<title>Mark Seeliger&#x27; Projects</title>
+<title>Mark Seeliger&#x27;s Projects</title>
 <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.15/dist/tailwind.min.css" rel="stylesheet">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Mark Seeliger&#x27; Projects" />
+<meta property="og:title" content="Mark Seeliger&#x27;s Projects" />
 <meta property="og:type" content="website" />
-<meta property="og:description" content="&#x27;" />
+<meta property="og:description" content="Projects I&#x27;ve built." />
 <link rel="shortcut icon" href="/favicon.ico">
 <meta name="theme-color" content="#ffffff">
-<meta name="Description" content="&#x27;v">
+<meta name="Description" content="Projects I&#x27;ve built.">
 <script src="scripts.js" defer></script>
 </head>
 
@@ -323,7 +322,7 @@ a {
 <nav class="menu">
   <ul class="flex space-x-6">
     <li><a href="/" id="main">about</a></li>
-    <li><a class="active" href="/projects">projects</a></li>
+    <li><a class="active" href="/projects" id="projects">projects</a></li>
     <li><a href="/experience" id="experience">experience</a></li>
   </ul>
 </nav>
@@ -354,10 +353,10 @@ a {
         <!-- marksql Project -->
         <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition duration-300">
             <a href="https://github.com/profess/markdb" target="_blank" id="marksql">
-                <img src="/static/projectphotos/marksql/marksql.png" alt="markdb Picture" class="w-full h-60 object-cover rounded-tlg">
+                <img src="/static/projectphotos/marksql/marksql.png" alt="markdb Picture" class="w-full h-60 object-cover rounded-t-lg">
             </a>
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2 underline hover:text-gray-700">MarkSQL</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2 underline hover:text-gray-700">MarkSQL</h3>
                 <p class="text-gray-700 text-sm">
                     An RDBMS w/ buffer pool manager, slotted-page table heap, and B+ tree indexing.
                 </p>
@@ -367,10 +366,10 @@ a {
         <!-- Redis Project -->
         <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition duration-300">
             <a href="https://github.com/profess/redis" target="_blank" id="redis">
-                <img src="/static/projectphotos/redis/redis.png" alt="Redis Picture" class="w-full h-60 object-cover rounded-tlg">
+                <img src="/static/projectphotos/redis/redis.png" alt="Redis Picture" class="w-full h-60 object-cover rounded-t-lg">
             </a>
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2 underline hover:text-gray-700">Redis Implementation</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2 underline hover:text-gray-700">Redis Implementation</h3>
                 <p class="text-gray-700 text-sm">
                     My redis implementation w/ networking, multithreaded request handling, and persistent storage experimentation.
                 </p>
@@ -383,7 +382,7 @@ a {
                 <img src="/static/projectphotos/unix-shell/unix-shell.png" alt="Unix Picture" class="w-full h-60 object-cover rounded-t-lg">
             </a>
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2 underline hover:text-gray-700">Unix Shell</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2 underline hover:text-gray-700">Unix Shell</h3>
                 <p class="text-gray-700 text-sm">
                     Implemented Unix Shell from scratch, supporting common Unix shell features such as piping, redirection, logical chaining, and subshell execution.
                 </p>
@@ -396,7 +395,7 @@ a {
                 <img src="/static/projectphotos/garbage-collection/garbagecollection.png" alt="Garbage Collection Picture" class="w-full h-60 object-cover rounded-t-lg">
             </a>
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2 underline hover:text-gray-700">Garbage Collector</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2 underline hover:text-gray-700">Garbage Collector</h3>
                 <p class="text-gray-700 text-sm">
                     Developed reference counting, mark and sweep, as well as stop and copy implementations in Rust.
                 </p>
@@ -406,10 +405,10 @@ a {
         <!-- Thread Pool -->
         <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition duration-300">
             <a href="https://github.com/profess/ThreadPoolWS" target="_blank" id="threadpool">
-                <img src="/static/projectphotos/threadpool/threadpool.svg" alt="Thread Pool Diagram" class="w-full h-60 object-cover rounded-tlg">
+                <img src="/static/projectphotos/threadpool/threadpool.svg" alt="Thread Pool Diagram" class="w-full h-60 object-cover rounded-t-lg">
             </a>
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2 underline hover:text-gray-700">Thread Pool</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2 underline hover:text-gray-700">Thread Pool</h3>
                 <p class="text-gray-700 text-sm">
                     A concurrency project for scheduling work across reusable worker threads with queue-based task dispatch.
                 </p>
@@ -419,10 +418,10 @@ a {
         <!-- Pinterest Implementation -->
         <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition duration-300">
             <a href="https://github.com/profess/pinterest" target="_blank" id="pinterest">
-                <img src="/static/projectphotos/pinterest/pinterest.png" alt="Pinterest Implementation Mockup" class="w-full h-60 object-cover rounded-tlg">
+                <img src="/static/projectphotos/pinterest/pinterest.png" alt="Pinterest Implementation Mockup" class="w-full h-60 object-cover rounded-t-lg">
             </a>
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2 underline hover:text-gray-700">Pinterest Implementation</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2 underline hover:text-gray-700">Pinterest Implementation</h3>
                 <p class="text-gray-700 text-sm">
                     A Pinterest-style application implemented using Springboot, AWS S3, EC2, Lambdas, and SQS.
                 </p>
@@ -432,10 +431,10 @@ a {
         <!-- Rate Limiter -->
         <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition duration-300">
             <a href="https://github.com/profess/ratelimit" target="_blank" id="ratelimiter">
-                <img src="/static/projectphotos/ratelimiter/ratelimiter.svg" alt="Rate Limiter Diagram" class="w-full h-60 object-cover rounded-tlg">
+                <img src="/static/projectphotos/ratelimiter/ratelimiter.svg" alt="Rate Limiter Diagram" class="w-full h-60 object-cover rounded-t-lg">
             </a>
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2 underline hover:text-gray-700">Rate Limiter</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2 underline hover:text-gray-700">Rate Limiter</h3>
                 <p class="text-gray-700 text-sm">
                     A backend systems project for controlling request throughput and protecting services from traffic spikes.
                 </p>
@@ -445,10 +444,10 @@ a {
         <!-- URL Shortener -->
         <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition duration-300">
             <a href="https://github.com/profess/URLShrinker" target="_blank" id="urlshortener">
-                <img src="/static/projectphotos/urlshortener/urlshortener.svg" alt="URL Shortener Diagram" class="w-full h-60 object-cover rounded-tlg">
+                <img src="/static/projectphotos/urlshortener/urlshortener.svg" alt="URL Shortener Diagram" class="w-full h-60 object-cover rounded-t-lg">
             </a>
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2 underline hover:text-gray-700">URL Shortener</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2 underline hover:text-gray-700">URL Shortener</h3>
                 <p class="text-gray-700 text-sm">
                     A web service for generating compact links, resolving redirects, and storing URL mappings efficiently.
                 </p>
@@ -461,7 +460,7 @@ a {
                 <img src="/static/projectphotos/interpreter/ocaml-interpreter.png" alt="OCaml Picture" class="w-full h-60 object-cover rounded-t-lg">
             </a>
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2 underline hover:text-gray-700">Interpreter</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2 underline hover:text-gray-700">Interpreter</h3>
                 <p class="text-gray-700 text-sm">
                     Built an Interpreter and an REPL (interactive toplevel) tool for a dynamically typed version of OCaml.
                 </p>
@@ -471,10 +470,10 @@ a {
         <!-- March Madness Model -->
         <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition duration-300">
             <a href="https://github.com/profess/MarchMadness" target="_blank" id ="marchmadness">
-                <img src="/static/projectphotos/marchmadness/march-madness-model-results.png" alt="March Madness Logo" class="w-full h-60 object-cover rounded-tlg">
+                <img src="/static/projectphotos/marchmadness/march-madness-model-results.png" alt="March Madness Logo" class="w-full h-60 object-cover rounded-t-lg">
             </a>
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2 underline hover:text-gray-700">March Madness Model</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2 underline hover:text-gray-700">March Madness Model</h3>
                 <p class="text-gray-700 text-sm">
                     A predictive analytics project optimizing NCAA basketball brackets using data-driven methods.
                 </p>
@@ -484,10 +483,10 @@ a {
         <!-- Evaluating Scams -->
         <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition duration-300">
             <a href="https://github.com/profess/ScamEvaluation" target="_blank" id="scam">
-                <img src="/static/projectphotos/scam-evaluation/scamevaltitle.png" alt="Academic Paper First Page" class="w-full h-60 object-cover rounded-tlg">
+                <img src="/static/projectphotos/scam-evaluation/scamevaltitle.png" alt="Academic Paper First Page" class="w-full h-60 object-cover rounded-t-lg">
             </a>
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2 underline hover:text-gray-700">Evaluating Scams</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2 underline hover:text-gray-700">Evaluating Scams</h3>
                 <p class="text-gray-700 text-sm">
                     A study comparing GPT-4.0 and Gemini-1.5-Pro in detecting email scams, achieving an 87% accuracy rate.
                 </p>
@@ -500,7 +499,7 @@ a {
                 <img src="/static/projectphotos/maze/maze3.png" alt="Maze Picture" class="w-full h-60 object-cover rounded-t-lg">
             </a>
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2 underline hover:text-gray-700">Maze Solver</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2 underline hover:text-gray-700">Maze Solver</h3>
                 <p class="text-gray-700 text-sm">
                     Demonstrates DFS, BFS, and Dijkstra's algorithm for solving mazes, developed as part of CMSC132 coursework.
                 </p>
@@ -513,7 +512,7 @@ a {
                 <img src="/static/projectphotos/snake/snake2.png" alt="Snake Picture" class="w-full h-60 object-cover rounded-t-lg">
             </a>
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2 underline hover:text-gray-700">Snake Game</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2 underline hover:text-gray-700">Snake Game</h3>
                 <p class="text-gray-700 text-sm">
                     A modern take on the classic Snake game built with C++ and SDL, featuring sound effects and animations.
                 </p>
@@ -523,10 +522,10 @@ a {
         <!-- Blackjack Project -->
         <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition duration-300">
             <a href="https://github.com/profess/BlackjackSimulator" target="_blank" id="blackjack">
-                <img src="/static/projectphotos/blackjack/blackjack3.png" alt="Blackjack Picture" class="w-full h-60 object-cover rounded-tlg">
+                <img src="/static/projectphotos/blackjack/blackjack3.png" alt="Blackjack Picture" class="w-full h-60 object-cover rounded-t-lg">
             </a>
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2 underline hover:text-gray-700">Blackjack Simulator</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2 underline hover:text-gray-700">Blackjack Simulator</h3>
                 <p class="text-gray-700 text-sm">
                     A Java-based application simulating Blackjack against a dealer with an intuitive Java Swing interface.
                 </p>
@@ -555,13 +554,14 @@ Icons from https://github.com/encharm/Font-Awesome-SVG-PNG, licensed under SIL O
 <footer class="footer">
   <div class="footer-container">
     <div class="footer-contact">
-      <a rel="noopener" target="_blank" id="github"href="https://github.com/profess">
+      <a rel="noopener" target="_blank" id="github" href="https://github.com/profess">
         <span class="screen-reader-text">GitHub profile</span>
         <svg aria-hidden="true" width="22px" height="22px" viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg">
           <path d="M896 128q209 0 385.5 103t279.5 279.5 103 385.5q0 251-146.5 451.5t-378.5 277.5q-27 5-40-7t-13-30q0-3 .5-76.5t.5-134.5q0-97-52-142 57-6 102.5-18t94-39 81-66.5 53-105 20.5-150.5q0-119-79-206 37-91-8-204-28-9-81 11t-92 44l-38 24q-93-26-192-26t-192 26q-16-11-42.5-27t-83.5-38.5-85-13.5q-45 113-8 204-79 87-79 206 0 85 20.5 150t52.5 105 80.5 67 94 39 102.5 18q-39 36-49 103-21 10-45 15t-57 5-65.5-21.5-55.5-62.5q-19-32-48.5-52t-49.5-24l-20-3q-21 0-29 4.5t-5 11.5 9 14 13 12l7 5q22 10 43.5 38t31.5 51l10 23q13 38 44 61.5t67 30 69.5 7 55.5-3.5l23-4q0 38 .5 88.5t.5 54.5q0 18-13 30t-40 7q-232-77-378.5-277.5t-146.5-451.5q0-209 103-385.5t279.5-279.5 385.5-103zm-477 1103q3-7-7-12-10-3-13 2-3 7 7 12 9 6 13-2zm31 34q7-5-2-16-10-9-16-3-7 5 2 16 10 10 16 3zm30 45q9-7 0-19-8-13-17-6-9 5 0 18t17 7zm42 42q8-8-4-19-12-12-20-3-9 8 4 19 12 12 20 3zm57 25q3-11-13-16-15-4-19 7t13 15q15 6 19-6zm63 5q0-13-17-11-16 0-16 11 0 13 17 11 16 0 16-11zm58-10q-2-11-18-9-16 3-14 15t18 8 14-14z" fill="#fff"/>
         </svg>
       </a>
       <a rel="noopener" target="_blank" id="linkedin" href="https://www.linkedin.com/in/mark-seeliger/">
+        <span class="screen-reader-text">LinkedIn profile</span>
         <svg aria-hidden="true" width="22px" height="22px" viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg">
           <path d="M477 625v991h-330v-991h330zm21-306q1 73-50.5 122t-135.5 49h-2q-82 0-132-49t-50-122q0-74 51.5-122.5t134.5-48.5 133 48.5 51 122.5zm1166 729v568h-329v-530q0-105-40.5-164.5t-126.5-59.5q-63 0-105.5 34.5t-63.5 85.5q-11 30-11 81v553h-329q2-399 2-647t-1-296l-1-48h329v144h-2q20-32 41-56t56.5-52 87-43.5 114.5-15.5q171 0 275 113.5t104 332.5z" fill="#fff"/>
         </svg>

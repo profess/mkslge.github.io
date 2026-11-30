@@ -99,7 +99,6 @@ a {
 .content {
   font-weight: 300;
   font-size: 18pt;
-  padding: 30px;
   padding: 0 10%;
   flex-grow: 1;
 }
@@ -304,33 +303,25 @@ a {
 
 }
 </style>
-<title>Mark Seeliger&#x27; Projects</title>
+<title>Mark Seeliger&#x27;s Experience</title>
 <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.15/dist/tailwind.min.css" rel="stylesheet">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Mark Seeliger&#x27; Projects" />
+<meta property="og:title" content="Mark Seeliger&#x27;s Experience" />
 <meta property="og:type" content="website" />
-<meta property="og:description" content="&#x27;" />
+<meta property="og:description" content="Where I&#x27;ve worked." />
 <link rel="shortcut icon" href="/favicon.ico">
 <meta name="theme-color" content="#ffffff">
-<meta name="Description" content="&#x27;v">
+<meta name="Description" content="Where I&#x27;ve worked.">
 <script src="scripts.js" defer></script>
 </head>
 
-
-<script>
-
-    document.addEventListener("DOMContentLoaded", () => {
-      animateLoading("my-experience");
-    });
-
-</script>
 <body>
 
 <nav class="menu">
   <ul>
     <li><a href="/" id="main">about</a></li>
     <li><a  href="/projects" id="projects">projects</a></li>
-    <li><a class="active" id="projects">experience</a></li>
+    <li><a class="active" href="/experience" id="experience">experience</a></li>
   </ul>
 </nav>
 
@@ -362,7 +353,7 @@ a {
               class="w-full h-60 object-contain rounded-t-lg">
 
           <div class="p-4">
-              <h3 class="text-2xl font-semibold text-black-600 mb-2">
+              <h3 class="text-2xl font-semibold text-black mb-2">
                   CMSC330 Teaching Assistant
               </h3>
 
@@ -382,7 +373,7 @@ a {
               class="w-full h-60 object-contain rounded-t-lg">
 
           <div class="p-4">
-              <h3 class="text-2xl font-semibold text-black-600 mb-2">
+              <h3 class="text-2xl font-semibold text-black mb-2">
                   CMSC389O Teaching Assistant
               </h3>
 
@@ -399,35 +390,34 @@ a {
 
         <!-- Microsoft Internship -->
         <div class="bg-white shadow-lg rounded-lg overflow-hidden transform">
-                <img src="/static/internships/microsoftlogo.webp" alt="MSFT Logo" class="w-full h-60 object-cover rounded-tlg">
-            </a>
+                <img src="/static/internships/microsoftlogo.webp" alt="MSFT Logo" class="w-full h-60 object-cover rounded-t-lg">
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2">Microsoft</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2">Microsoft</h3>
                 <p class="text-gray-700 text-sm">
                     From May to August 2026, I interned in the Agentic Security org, working as a Software Engineer on evaluation infrastructure and large scale agentic security systems.
+            </p>
             </div>
         </div>
     
 
         <!-- Research Assistant Internship -->
         <div class="bg-white shadow-lg rounded-lg overflow-hidden transform">
-                <img src="/static/internships/umd.jpg" alt="UMD Logo" class="w-full h-60 object-cover rounded-tlg">
-            </a>
+                <img src="/static/internships/umd.jpg" alt="UMD Logo" class="w-full h-60 object-cover rounded-t-lg">
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2">University Of Maryland</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2">University Of Maryland</h3>
                 <p class="text-gray-700 text-sm">
                     During the Fall 2024 semester, I worked as a Research Assistant Intern at UMD under Dr. Joseph Dien,
                     on a study investigating neural markers distinguishing anxiety and stress using brainwave 
                     analysis.
+            </p>
             </div>
         </div>
 
         <!-- Textron Internship -->
         <div class="bg-white shadow-lg rounded-lg overflow-hidden transform">
-                <img src="/static/internships/textron-alt-logo.jpg" alt="Textron Logo" class="w-full h-60 object-cover rounded-tlg">
-            </a>
+                <img src="/static/internships/textron-alt-logo.jpg" alt="Textron Logo" class="w-full h-60 object-cover rounded-t-lg">
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2">Textron</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2">Textron</h3>
                 <p class="text-gray-700 text-sm">
                     From June to August 2025, I am interned at Textron, where I worked as a software engineer,
                     developing internal tools on the Custom Dev & Analytics Team.
@@ -440,15 +430,15 @@ a {
     
         <!-- NASA Internship -->
         <div class="bg-white shadow-lg rounded-lg overflow-hidden transform">
-                <img src="/static/internships/nasa-alt-logo.jpg" alt="NASA Logo" class="w-full h-60 object-cover rounded-tlg">
-            </a>
+                <img src="/static/internships/nasa-alt-logo.jpg" alt="NASA Logo" class="w-full h-60 object-cover rounded-t-lg">
             <div class="p-4">
-                <h3 class="text-2xl font-semibold text-black-600 mb-2">NASA</h3>
+                <h3 class="text-2xl font-semibold text-black mb-2">NASA</h3>
                 <p class="text-gray-700 text-sm">
                     From January to May 2025 I interned at NASA as a software engineer, where I worked on indoor positioning software.
                 </p>
             </div>
-        </div>  
+        </div>
+    </div>
   </section>
   
 </section>
@@ -460,13 +450,14 @@ Icons from https://github.com/encharm/Font-Awesome-SVG-PNG, licensed under SIL O
 <footer class="footer">
   <div class="footer-container">
     <div class="footer-contact">
-      <a rel="noopener" target="_blank" id="github"href="https://github.com/profess">
+      <a rel="noopener" target="_blank" id="github" href="https://github.com/profess">
         <span class="screen-reader-text">GitHub profile</span>
         <svg aria-hidden="true" width="22px" height="22px" viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg">
           <path d="M896 128q209 0 385.5 103t279.5 279.5 103 385.5q0 251-146.5 451.5t-378.5 277.5q-27 5-40-7t-13-30q0-3 .5-76.5t.5-134.5q0-97-52-142 57-6 102.5-18t94-39 81-66.5 53-105 20.5-150.5q0-119-79-206 37-91-8-204-28-9-81 11t-92 44l-38 24q-93-26-192-26t-192 26q-16-11-42.5-27t-83.5-38.5-85-13.5q-45 113-8 204-79 87-79 206 0 85 20.5 150t52.5 105 80.5 67 94 39 102.5 18q-39 36-49 103-21 10-45 15t-57 5-65.5-21.5-55.5-62.5q-19-32-48.5-52t-49.5-24l-20-3q-21 0-29 4.5t-5 11.5 9 14 13 12l7 5q22 10 43.5 38t31.5 51l10 23q13 38 44 61.5t67 30 69.5 7 55.5-3.5l23-4q0 38 .5 88.5t.5 54.5q0 18-13 30t-40 7q-232-77-378.5-277.5t-146.5-451.5q0-209 103-385.5t279.5-279.5 385.5-103zm-477 1103q3-7-7-12-10-3-13 2-3 7 7 12 9 6 13-2zm31 34q7-5-2-16-10-9-16-3-7 5 2 16 10 10 16 3zm30 45q9-7 0-19-8-13-17-6-9 5 0 18t17 7zm42 42q8-8-4-19-12-12-20-3-9 8 4 19 12 12 20 3zm57 25q3-11-13-16-15-4-19 7t13 15q15 6 19-6zm63 5q0-13-17-11-16 0-16 11 0 13 17 11 16 0 16-11zm58-10q-2-11-18-9-16 3-14 15t18 8 14-14z" fill="#fff"/>
         </svg>
       </a>
       <a rel="noopener" target="_blank" id="linkedin" href="https://www.linkedin.com/in/mark-seeliger/">
+        <span class="screen-reader-text">LinkedIn profile</span>
         <svg aria-hidden="true" width="22px" height="22px" viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg">
           <path d="M477 625v991h-330v-991h330zm21-306q1 73-50.5 122t-135.5 49h-2q-82 0-132-49t-50-122q0-74 51.5-122.5t134.5-48.5 133 48.5 51 122.5zm1166 729v568h-329v-530q0-105-40.5-164.5t-126.5-59.5q-63 0-105.5 34.5t-63.5 85.5q-11 30-11 81v553h-329q2-399 2-647t-1-296l-1-48h329v144h-2q20-32 41-56t56.5-52 87-43.5 114.5-15.5q171 0 275 113.5t104 332.5z" fill="#fff"/>
         </svg>
@@ -475,6 +466,14 @@ Icons from https://github.com/encharm/Font-Awesome-SVG-PNG, licensed under SIL O
     </div>
   </div>
 </footer>
+
+<script>
+
+    document.addEventListener("DOMContentLoaded", () => {
+      animateLoading("my-experience");
+    });
+
+</script>
 
 </body>
 </html>

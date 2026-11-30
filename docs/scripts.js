@@ -10,7 +10,7 @@ function loadHeader(text, speed = DEFAULT_SPEED) {
     let idx = 0;
     const typeWriting = () => {
         if (idx <= text.length) {
-            target.innerHTML = text.slice(0, idx);
+            target.textContent = text.slice(0, idx);
             idx++;
             setTimeout(typeWriting, speed);
         }

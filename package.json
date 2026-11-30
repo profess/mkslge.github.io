@@ -2,7 +2,6 @@
   "name": "mkslge.github.io",
   "version": "1.0.0",
   "description": "My personal website",
-  "main": "index.js",
   "scripts": {
     "test": "node scripts/validate-site.mjs",
     "start": "npm run build && http-server docs",
@@ -19,10 +18,6 @@
     "url": "https://github.com/profess/mkslge.github.io/issues"
   },
   "homepage": "https://github.com/profess/mkslge.github.io#readme",
-  "dependencies": {
-    "cpy": "^11.0.1",
-    "handlebars": "^4.7.7"
-  },
   "devDependencies": {
     "http-server": "^14.1.1",
     "typescript": "^7.0.2"

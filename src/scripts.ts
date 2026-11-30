@@ -12,7 +12,7 @@ function loadHeader(text: string, speed: number = DEFAULT_SPEED): void {
     let idx = 0;
     const typeWriting = (): void => {
         if(idx <= text.length) {
-          target.innerHTML = text.slice(0, idx);
+          target.textContent = text.slice(0, idx);
           idx++;
           setTimeout(typeWriting, speed);
         }

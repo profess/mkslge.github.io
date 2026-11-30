@@ -1,11 +1,16 @@
+/*
+ * Shared styles for every page. Linked before Tailwind on purpose: where both
+ * set the same property with equal specificity, Tailwind's later rule wins.
+ */
+
 :root {
-  --site-bg: #ffffff;
-  --site-fg: #111111;
-  --site-accent: #111111;
-  --site-muted: #666666;
-  --site-inverse: #ffffff;
-  --site-surface: #1f1f1f;
+  --site-fg: black;
+  --site-accent: hsl(0, 72%, 42%);
+  --site-inverse: white;
+  --site-inverse-muted: lightgray;
 }
+
+/* ---------- Base ---------- */
 
 body {
   position: absolute;
@@ -17,10 +22,9 @@ body {
   left: 0;
   top: 0;
   right: 0;
-  background-color: var(--site-bg);
-  color: var(--site-fg);
 }
 
+/* Hide the scrollbar while keeping the page scrollable. */
 html,
 body {
   overflow-y: scroll;
@@ -40,6 +44,8 @@ a {
   border-bottom: 1px solid var(--site-accent);
 }
 
+/* Visually hidden but read by screen readers.
+   Borrowed from https://haltersweb.github.io/Accessibility/svg.html */
 .screen-reader-text {
   position: absolute !important;
   display: block;
@@ -50,17 +56,18 @@ a {
   margin: -1px;
   border: 0;
   padding: 0;
-  clip: rect(0px, 0px, 0px, 0px);
+  clip: rect(0px, 0px, 0px, 0px); /* deprecated */
   clip-path: polygon(0px 0px, 0px 0px, 0px 0px, 0px 0px);
-  white-space: nowrap;
+  white-space: nowrap; /* LFs are not read as spaces by screen readers */
 }
+
+/* ---------- Navigation ---------- */
 
 .menu {
   height: 100px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: var(--site-surface);
 }
 
 .menu ul {
@@ -80,29 +87,37 @@ a {
   font-size: 22pt;
   font-weight: 300;
   width: 100%;
-  color: var(--site-inverse);
   border: none;
   border-bottom: 1px solid transparent;
   padding-bottom: 2px;
 }
 
 .menu a:hover {
-  border-bottom: 1px solid var(--site-inverse);
+  border-bottom: 1px solid var(--site-accent);
 }
 
 .menu .active {
   font-weight: 500;
-  border-bottom: 1px solid var(--site-inverse);
 }
+
+/* ---------- Main content ---------- */
 
 .content {
   flex-grow: 1;
   font-weight: 300;
   font-size: 18pt;
+  padding: 0 10%;
 }
 
+/* The homepage has extra space above its heading. */
+.content-home {
+  padding: 2.5rem 10%;
+}
+
+/* ---------- Footer ---------- */
+
 .footer {
-  background-color: var(--site-surface);
+  background-color: var(--site-accent);
   color: var(--site-inverse);
   height: 100px;
   margin-top: 20px;
@@ -126,7 +141,57 @@ a {
   display: inline-block;
 }
 
-.footer a:hover,
+.footer a:hover {
+  color: var(--site-inverse-muted);
+}
+
 .footer span {
-  color: #d4d4d4;
+  padding-top: 10px;
+  color: var(--site-inverse-muted);
+}
+
+/* ---------- Homepage: about section ---------- */
+
+.about-image {
+  aspect-ratio: 3 / 4;
+  width: 100%;
+  max-width: 400px;
+  overflow: hidden;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  max-width: 100%;
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-content {
+  margin-bottom: 40px;
+}
+
+@media (min-width: 1200px) {
+  .about {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .about-content {
+    margin-bottom: 0;
+    padding-top: 1%;
+    flex-grow: 1;
+    flex-basis: 0;
+    margin-right: 10%;
+  }
+
+  .about-image {
+    flex-grow: 1;
+    flex-basis: 0;
+  }
 }

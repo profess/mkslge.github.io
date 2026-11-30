@@ -40,6 +40,14 @@ for (const fileName of htmlFiles) {
   }
 
   const html = await readFile(pagePath, "utf8");
+
+  if (/<style[\s>]/i.test(html)) {
+    failures.push(`${fileName}: has an inline <style> block (put shared CSS in docs/styles.css)`);
+  }
+
+  if (!/<link[^>]+href=["']\/styles\.css["']/i.test(html)) {
+    failures.push(`${fileName}: does not link /styles.css`);
+  }
   const references = html.matchAll(/(?:src|href)\s*=\s*["']([^"']+)["']/gi);
 
   for (const [, reference] of references) {

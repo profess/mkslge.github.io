@@ -19,13 +19,14 @@ function loadHeader(text, speed = DEFAULT_SPEED) {
 }
 function animateSlideshow() {
     const prefix = "/static/coverphotos/";
-    const imageArray = ["mark_providence_photo.jpg", "mark_acadia_photo.jpg", "mark_bern_photo.jpg"];
+    const imageArray = ["mark_seattle_photo.jpg", "mark_acadia_photo.jpg", "mark_providence_photo.jpg", "mark_bern_photo.jpg", "mark_egypt_photo.jpg", "mark_beach_photo.jpg", "mark_washington_photo.jpg"];
     const length = imageArray.length;
     const imageElement = document.getElementById("cover-image");
     if (!imageElement) {
         return;
     }
-    let index = 0;
+    //start at a random photo on each page load, then cycle in order
+    let index = Math.floor(Math.random() * length);
     const changeImage = () => {
         //fade out the current image
         imageElement.style.opacity = '0';

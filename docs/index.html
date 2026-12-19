@@ -24,7 +24,7 @@
 
 <nav class="menu">
   <ul class="flex space-x-6">
-    <li><a class="active" href="/" id="main">about</a></li>
+    <li><a class="active" aria-current="page" href="/" id="main">about</a></li>
 
     <li><a href="/projects" id="projects">projects</a></li>
 
@@ -41,6 +41,7 @@
   document.addEventListener("DOMContentLoaded", () => {
       loadHeader("Nice to meet you, I'm Mark ");
       animateSlideshow();
+      setupEmailCopy();
   });
 </script>
 
@@ -54,6 +55,13 @@
       <br>
       <p>
         Outside of school and technology, I love playing basketball, table-tennis, hiking, and reading.
+      </p>
+      <br>
+      <p>
+        Want to chat? Reach me at
+        <!-- Spelled out so scrapers don't find the address; the button copies the real one (see setupEmailCopy). -->
+        <button type="button" class="email-copy" id="email-copy" title="Click to copy">marklseeliger<span class="email-sep"> [at] </span>gmail<span class="email-sep"> [dot] </span>com</button>
+        <span class="email-status" id="email-status" role="status" aria-live="polite"></span>
       </p>
     </div>
   

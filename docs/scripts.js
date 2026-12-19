@@ -54,6 +54,33 @@ function animateSlideshow() {
     initializeSlideshow();
     setInterval(changeImage, 60000);
 }
+// The page only shows "name [at] gmail [dot] com"; the real address is assembled here so it never appears whole in the HTML.
+const EMAIL_PARTS = ["marklseeliger", "gmail.com"];
+const COPY_STATUS_MS = 2000;
+function setupEmailCopy() {
+    const button = document.getElementById("email-copy");
+    const status = document.getElementById("email-status");
+    if (!button || !status) {
+        return;
+    }
+    let clearTimer;
+    const showStatus = (message) => {
+        status.textContent = message;
+        window.clearTimeout(clearTimer);
+        clearTimer = window.setTimeout(() => {
+            status.textContent = "";
+        }, COPY_STATUS_MS);
+    };
+    button.addEventListener("click", () => {
+        const address = EMAIL_PARTS.join("@");
+        // The Clipboard API needs a secure context (https or localhost) and can be refused by the browser.
+        if (!navigator.clipboard) {
+            showStatus("couldn't copy");
+            return;
+        }
+        navigator.clipboard.writeText(address).then(() => showStatus("copied!"), () => showStatus("couldn't copy"));
+    });
+}
 function animateLoading(id) {
     window.addEventListener("load", () => {
         const section = document.getElementById(id);

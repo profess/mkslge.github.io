@@ -12,10 +12,10 @@
 
 /* ---------- Base ---------- */
 
-/* "Minecraft" by Craftron Gaming, from https://www.dafont.com/minecraft.font (listed as 100% Free). */
+/* "Minecraft" by Jacob Debono (JDGraphics), from https://www.fontspace.com/minecraft-font-f28180 (Public Domain / free for commercial use). */
 @font-face {
   font-family: "Minecraft";
-  src: url("/static/fonts/Minecraft.ttf") format("truetype");
+  src: url("/static/fonts/Minecraft-Regular.otf") format("opentype");
   font-display: swap;
 }
 

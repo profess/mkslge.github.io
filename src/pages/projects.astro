@@ -1,0 +1,24 @@
+---
+import CardGrid from "../components/CardGrid.astro";
+import { projects } from "../data/projects";
+import Base from "../layouts/Base.astro";
+---
+<Base title="Mark Seeliger's Projects" description="Projects I've built.">
+<section class="content">
+  <h1 id="typing-effect" class="text-4xl font-extrabold tracking-tight">Here's what I've built.</h1>
+  <br>
+  <p>
+    Below is a sampling of projects that I have built that I think are interesting.
+    For the full list of what I've built, visit my
+    <a href="https://github.com/profess/">GitHub profile</a>.
+  </p>
+  <br>
+  <CardGrid id="my-projects" cards={projects} />
+</section>
+
+<script>
+  import { loadHeader } from "../scripts";
+
+  loadHeader("Here's what I've built.");
+</script>
+</Base>

@@ -1,9 +1,8 @@
-// Source for docs/scripts.js. Edit this file and run `npm run build`.
-// Loaded as a classic script: these functions are globals called from inline <script> blocks in the HTML pages.
+// Browser behavior, imported by the <script> blocks in the pages and components.
 
 const DEFAULT_SPEED = 20;
 
-function loadHeader(text: string, speed: number = DEFAULT_SPEED): void {
+export function loadHeader(text: string, speed: number = DEFAULT_SPEED): void {
     const target = document.getElementById("typing-effect");
     if(!target) {
         return;
@@ -20,7 +19,7 @@ function loadHeader(text: string, speed: number = DEFAULT_SPEED): void {
     typeWriting();
 }
 
-function animateSlideshow(): void {
+export function animateSlideshow(): void {
     const prefix = "/static/coverphotos/";
     const imageArray = ["mark_seattle_photo.jpg", "mark_acadia_photo.jpg", "mark_providence_photo.jpg", "mark_bern_photo.jpg", "mark_egypt_photo.jpg", "mark_beach_photo.jpg", "mark_washington_photo.jpg"];
     const length = imageArray.length;
@@ -71,7 +70,7 @@ function animateSlideshow(): void {
 const EMAIL_PARTS = ["marklseeliger", "gmail.com"];
 const COPY_STATUS_MS = 2000;
 
-function setupEmailCopy(): void {
+export function setupEmailCopy(): void {
     const button = document.getElementById("email-copy");
     const status = document.getElementById("email-status");
     if(!button || !status) {
@@ -101,12 +100,8 @@ function setupEmailCopy(): void {
     });
 }
 
-function animateLoading(id: string): void {
+export function animateLoading(section: HTMLElement): void {
     window.addEventListener("load", () => {
-        const section = document.getElementById(id);
-        if(!section) {
-            return;
-        }
         section.classList.remove("opacity-0", "translate-y-5");
         section.classList.add("opacity-100", "translate-y-0");
     });

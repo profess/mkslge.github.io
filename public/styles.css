@@ -1,0 +1,272 @@
+/*
+ * Shared styles for every page. Linked before Tailwind on purpose: where both
+ * set the same property with equal specificity, Tailwind's later rule wins.
+ */
+
+:root {
+  --site-fg: black;
+  --site-fg-muted: #8a8a8a;
+  --site-accent: #111111;
+  --site-inverse: white;
+  --site-inverse-muted: lightgray;
+}
+
+/* ---------- Base ---------- */
+
+/* "Minecraft" by Jacob Debono (JDGraphics), from https://www.fontspace.com/minecraft-font-f28180 (Public Domain / free for commercial use). */
+@font-face {
+  font-family: "Minecraft";
+  src: url("/static/fonts/Minecraft-Regular.otf") format("opentype");
+  font-display: swap;
+}
+
+/* "html body" outranks Tailwind's preflight, which loads later and resets body's font. */
+html body {
+  font-family: "Minecraft", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+body {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  margin: 0;
+  left: 0;
+  top: 0;
+  right: 0;
+}
+
+/* Hide the scrollbar while keeping the page scrollable. */
+html,
+body {
+  overflow-y: scroll;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+a {
+  color: var(--site-fg);
+  text-decoration: none;
+  border-bottom: 1px solid var(--site-accent);
+}
+
+/* Visually hidden but read by screen readers.
+   Borrowed from https://haltersweb.github.io/Accessibility/svg.html */
+.screen-reader-text {
+  position: absolute !important;
+  display: block;
+  visibility: visible;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  clip: rect(0px, 0px, 0px, 0px); /* deprecated */
+  clip-path: polygon(0px 0px, 0px 0px, 0px 0px, 0px 0px);
+  white-space: nowrap; /* LFs are not read as spaces by screen readers */
+}
+
+/* ---------- Navigation ---------- */
+
+.menu {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu ul {
+  padding: 0 10px;
+  margin: 0;
+}
+
+.menu li {
+  list-style: none;
+  text-align: right;
+  display: inline-block;
+  padding-right: 8px;
+}
+
+.menu a {
+  display: block;
+  font-size: 22pt;
+  font-weight: 300;
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 2px;
+}
+
+/* Current page: full black with a permanent underline; the other links sit back in gray until hovered.
+   Weight alone can't show it, because the pixel font has a single weight. */
+.menu a:not(.active) {
+  color: var(--site-fg-muted);
+  transition: color 0.15s;
+}
+
+.menu a:hover {
+  color: var(--site-fg);
+  border-bottom: 1px solid var(--site-accent);
+}
+
+.menu .active {
+  color: var(--site-fg);
+  border-bottom: 2px solid var(--site-accent);
+}
+
+.menu a:focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 4px;
+}
+
+/* The pixel font is wide; keep the three nav links on one line on phones. */
+@media (max-width: 600px) {
+  .menu a {
+    font-size: 15pt;
+  }
+}
+
+@media (max-width: 360px) {
+  .menu a {
+    font-size: 12pt;
+  }
+}
+
+/* ---------- Main content ---------- */
+
+.content {
+  flex-grow: 1;
+  font-weight: 300;
+  font-size: 18pt;
+  padding: 0 10%;
+}
+
+/* The homepage has extra space above its heading. */
+.content-home {
+  padding: 2.5rem 10%;
+}
+
+/* ---------- Footer ---------- */
+
+.footer {
+  background-color: var(--site-accent);
+  color: var(--site-inverse);
+  height: 100px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: row;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.footer a {
+  margin: 5px;
+  color: var(--site-inverse);
+  width: 20px;
+  height: 20px;
+  display: inline-block;
+}
+
+.footer a:hover {
+  color: var(--site-inverse-muted);
+}
+
+.footer span {
+  padding-top: 10px;
+  color: var(--site-inverse-muted);
+}
+
+/* ---------- Homepage: about section ---------- */
+
+.about-image {
+  aspect-ratio: 3 / 4;
+  width: 100%;
+  max-width: 400px;
+  overflow: hidden;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  max-width: 100%;
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-content {
+  margin-bottom: 40px;
+}
+
+/* Email line: a button styled like the site's links. Inline and underlined (not border-bottom) so the
+   wide pixel font can wrap the address across lines on phones and every line stays underlined. */
+.email-copy {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--site-fg);
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-color: var(--site-accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.email-copy:hover {
+  text-decoration-color: var(--site-fg-muted);
+}
+
+.email-copy:focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 3px;
+}
+
+.email-sep {
+  color: var(--site-fg-muted);
+}
+
+.email-status {
+  margin-left: 0.4em;
+  font-size: 0.7em;
+  color: var(--site-fg-muted);
+}
+
+@media (min-width: 1200px) {
+  .about {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .about-content {
+    margin-bottom: 0;
+    padding-top: 1%;
+    flex-grow: 1;
+    flex-basis: 0;
+    margin-right: 10%;
+  }
+
+  .about-image {
+    flex-grow: 1;
+    flex-basis: 0;
+  }
+}

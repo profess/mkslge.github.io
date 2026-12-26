@@ -1,0 +1,19 @@
+---
+import type { CardData } from "../data/card";
+
+type Props = CardData;
+
+const { title, image, alt, blurb, fit = "object-cover", href, id } = Astro.props;
+const imageClass = `w-full h-60 ${fit} rounded-t-lg`;
+---
+<div class:list={["bg-white shadow-lg rounded-lg overflow-hidden transform", href && "hover:scale-105 transition duration-300"]}>
+    {href
+        ? <a href={href} target="_blank" id={id}>
+            <img src={image} alt={alt} class={imageClass}>
+        </a>
+        : <img src={image} alt={alt} class={imageClass}>}
+    <div class="p-4">
+        <h3 class:list={["text-2xl font-semibold text-black mb-2", href && "underline hover:text-gray-700"]}>{title}</h3>
+        <p class="text-gray-700 text-sm" set:html={blurb} />
+    </div>
+</div>

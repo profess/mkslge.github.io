@@ -1,0 +1,22 @@
+---
+import type { CardData } from "../data/card";
+import Card from "./Card.astro";
+
+interface Props {
+  id: string;
+  cards: CardData[];
+}
+
+const { id, cards } = Astro.props;
+---
+<section class="reveal mb-12 opacity-0 translate-y-5 transition-all duration-700 ease-in-out" id={id}>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {cards.map((card) => <Card {...card} />)}
+    </div>
+</section>
+
+<script>
+  import { animateLoading } from "../scripts";
+
+  document.querySelectorAll<HTMLElement>(".reveal").forEach(animateLoading);
+</script>

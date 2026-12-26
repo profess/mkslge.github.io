@@ -1,0 +1,23 @@
+---
+import CardGrid from "../components/CardGrid.astro";
+import { experience } from "../data/experience";
+import Base from "../layouts/Base.astro";
+---
+<Base title="Mark Seeliger's Experience" description="Where I've worked.">
+<section class="content">
+  <h1 id="typing-effect" class="text-4xl font-extrabold tracking-tight">Here's where I've worked.</h1>
+  <br>
+  <p>
+    For more info connect with me on my
+    <a href="https://www.linkedin.com/in/mark-seeliger/">LinkedIn profile</a>.
+  </p>
+  <br>
+  <CardGrid id="my-experience" cards={experience} />
+</section>
+
+<script>
+  import { loadHeader } from "../scripts";
+
+  loadHeader("Here's where I've worked.");
+</script>
+</Base>

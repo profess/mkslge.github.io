@@ -4,9 +4,11 @@
   "description": "My personal website",
   "scripts": {
     "test": "node scripts/validate-site.mjs",
-    "start": "npm run build && http-server docs",
-    "build": "tsc",
-    "typecheck": "tsc --noEmit"
+    "start": "astro dev",
+    "build": "astro build",
+    "typecheck": "astro check",
+    "dev": "astro dev",
+    "preview": "astro preview"
   },
   "repository": {
     "type": "git",
@@ -19,7 +21,11 @@
   },
   "homepage": "https://github.com/profess/mkslge.github.io#readme",
   "devDependencies": {
-    "http-server": "^14.1.1",
-    "typescript": "^7.0.2"
+    "@astrojs/check": "^0.9.12",
+    "astro": "^7.5.3",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=22.23.4"
   }
 }
